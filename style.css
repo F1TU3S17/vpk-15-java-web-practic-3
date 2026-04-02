@@ -1,0 +1,290 @@
+.page {
+    font-family: var(--main-font);
+    margin: 0 auto;
+}
+
+.header {
+    width: 100%;
+    padding: 0 20vh;
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-link {
+    text-decoration: none;
+}
+
+.nav-item-list {
+    display: flex;
+    gap: 60px;
+}
+
+.nav-item {
+    color: var(--text-color);
+    font-size: var(--menu-text-size);
+}
+
+.site-title {
+    color: var(--header-title);
+    font-size: 26px;
+    font-weight: 900;
+}
+
+.accent-button {
+    background-color: var(--button-color);
+    color: var(--button-text-color);
+    font-weight: 500;
+    border-radius: 2px;
+    padding: 4px 0;
+}
+
+.secondary-button {
+    background-color: transparent;
+    border: 2px solid var(--title-color);
+    border-radius: 2px;
+    color: var(--title-color);
+}
+
+.header-buuton {
+    font-size: 12px;
+    inline-size: 160px;
+}
+
+.hero-container {
+    height: 100vh;
+    background-image: url(images/designer_1.svg);
+    background-size: contain;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.main-title {
+    font-weight: 500;
+    font-size: var(--main-title-size);
+    line-height: 66px;
+    color: var(--title-color);
+    margin-bottom: 20px;
+}
+
+
+.hero-text-content {
+    font-size: 18px;
+    line-height: 30px;
+    color: var(--text-color)
+}
+
+.hero-text-content > p:not(:last-child) {
+    margin-bottom: 12px;
+}
+
+.hero-content {
+    max-inline-size: 540px;
+    margin: 20vh;
+}
+
+.hero-button {
+    inline-size: 190px;
+}
+
+.hero-buttons {
+    margin-top: 69px;
+    display: flex;
+    height: 36px;
+    width: 500px;
+    gap: 30px;
+}
+
+.main {
+    padding: 0 20vh;
+}
+
+.main-info-section {
+    margin-top: 80px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.content-block{
+    max-inline-size: 540px;
+    max-block-size: 550px;
+}
+
+.content-block-title {
+    font-weight: 500;
+    line-height: 48px;
+    font-size: 36px;
+    color: var(--title-color);
+}
+
+.text-content { 
+    color: var(--text-color);
+    line-height: 26px;
+}
+
+.text-content > p:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.card-info{
+    inline-size: 255px;
+}
+
+.card-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 14px;
+}
+
+.card-title {
+    font-weight: 500;
+    line-height: 26px;
+    color: var(--title-color);
+    margin-bottom: 6px;
+}
+
+.card-text-content {
+    font-size: 12px;
+    line-height: 18px;
+    color: var(--card-text-color);
+}
+
+.info-cards-container {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-section-image-container {
+    max-block-size: 525px;
+}
+.main-section-image {
+    object-fit: contain;
+}
+
+.info-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 170px;
+}
+
+.info-button {
+    margin-top: 40px;
+    block-size: 48px;
+    inline-size: 150px;
+}
+
+.footer-cta {
+    height: 100vh;
+    width: 100%;
+    background-image: url(images/Rectangle.svg);
+    background-size: 100vw;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+}
+
+.pricing-block {
+    display: flex;
+    justify-content: center;
+}
+
+.path-img-container {   
+    object-fit: cover;
+    object-position: center;
+    position: relative;
+}
+
+.pricing-block-content {
+    position: absolute;
+    display: flex;
+    flex-direction: column; 
+    margin-top: 20vh;
+    align-items: center;
+    height: 807px;
+    max-width: 600px;
+}
+
+.footer-cta-text {
+    text-align: center;
+}
+
+.path-image {
+    object-fit: cover;
+    object-position: center;
+}
+
+.price{
+    color: var(--price-color);
+    font-weight: 500;
+    font-size: 50px;
+    margin-top: 35px;
+}
+
+.price-subtitle{
+    color: var(--price-color);
+}
+
+.slogan {
+    margin-top: 60px;
+    color: var(--card-text-color);
+    font-size: 14;
+}
+
+.cta-button{
+    margin-top: 10px;
+    width: 190px;
+    height: 48px;
+}
+
+.footer-button {
+    width: 109px;
+    height: 54px;
+}
+
+.copyright {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--card-text-color);
+}
+
+.footer{
+    margin-top: 15vh;
+    height: fit-content;
+    background-color: var(--footer-color);
+    padding: 0 20vh;
+}
+
+.footer-top {
+    padding-top: 61px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.footer-divider {
+    color: var(--footer-divide);
+}
+
+.footer-bootom {
+    margin-top: 20px;
+    padding-bottom: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-menu-item {
+    color: #929ECC;
+}
+
+.social-net-list{
+    display: flex;
+    gap: 30px;
+}
+
+.social-net-item {
+    width: 16px;
+    height: 16px;
+}

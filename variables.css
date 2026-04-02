@@ -1,0 +1,17 @@
+:root {
+    --background-color: #fff;
+    --header-title: #37447E;
+    --button-color: #111B47;
+    --button-text-color: #fff;
+    --title-color: #091133;
+    --text-color: #505F98;
+    --main-font: "Roboto";
+    --menu-text-size: 14px;
+    --main-text-size: 16px;
+    --h2-size: 36px;
+    --main-title-size: 50px;
+    --card-text-color:#5D6970;
+    --price-color: #222F65;
+    --footer-divider: #CDD1D4;
+    --footer-color: #E7ECFF;
+}
